@@ -25,7 +25,7 @@
 
 <!-- Nút 1 -->
 <div align="center">
-  <a href="https://share.google/jU4IPxfhKek2Fipa1">
+  <a href="https://share.google/SB399hYI3TDEhXceg">
     <img src="https://img.shields.io/badge/DOWNLOAD-283593?style=for-the-badge&logo=google&labelColor=1A1A1A&color=283593" alt="Download" />
   </a>
 </div>
@@ -243,7 +243,7 @@ Không, cập nhật không ảnh hưởng.
 
 <!-- Nút 3 -->
 <div align="center">
-  <a href="https://share.google/jU4IPxfhKek2Fipa1">
+  <a href="https://share.google/SB399hYI3TDEhXceg">
     <img src="https://img.shields.io/badge/DOWNLOAD-283593?style=for-the-badge&logo=google&labelColor=1A1A1A&color=283593" alt="Download" />
   </a>
 </div>
